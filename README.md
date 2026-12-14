@@ -45,9 +45,9 @@
  
   ---
  
- <div>
-  <img height="177em" src="https://github-readme-stats.vercel.app/api?username=AlineAreda&show_icons=true&theme=dracula"/>
-  <img height="177em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlineAreda&layout=compact&theme=dracula"/>  
+ <div align="center">
+  <img height="177em" alt="Estatísticas do GitHub de Aline Areda" src="./profile/stats.svg"/>
+  <img height="177em" alt="Linguagens mais utilizadas por Aline Areda" src="./profile/top-langs.svg"/>
 </div>
   
   ### Minhas Redes 🤝 
