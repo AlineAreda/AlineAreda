@@ -46,7 +46,7 @@
   ---
  
  <div align="center">
-  <img height="177em" alt="Estatísticas do GitHub de Aline Areda" src="./profile/stats.svg"/>
+  <img height="177em" alt="Estatísticas do GitHub de Aline Areda" src="./profile/stats.svg?v=2"/>
   <img height="177em" alt="Linguagens mais utilizadas por Aline Areda" src="./profile/top-langs.svg"/>
 </div>
   
