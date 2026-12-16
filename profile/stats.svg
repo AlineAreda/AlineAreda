@@ -1,15 +1,15 @@
 
       <svg
-        width="320"
+        width="304"
         height="195"
-        viewBox="0 0 320 195"
+        viewBox="0 0 304 195"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Aline Areda&#39;s GitHub Stats</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  (last year) : 79, Total PRs: 31, Total Issues: 69, Contributed to (last year): 1</desc>
+        <title id="titleId">Aline Areda&#39;s GitHub Stats, Rank: B-</title>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  (last year) : 82, Total PRs: 31, Total Issues: 69, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 185.65608618919117;
+        stroke-dashoffset: 185.3773682580068;
       }
     }
   
@@ -117,7 +117,7 @@
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="319"
+          width="303"
           fill="#282a36"
           stroke-opacity="1"
         />
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >79</text>
+      >82</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
